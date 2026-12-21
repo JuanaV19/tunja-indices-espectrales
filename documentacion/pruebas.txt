@@ -1,0 +1,16 @@
+test_division_cero (test_indices.PruebasIndices.test_division_cero) ... ok
+test_escalado_dn (test_indices.PruebasIndices.test_escalado_dn) ... ok
+test_faltantes_y_duplicados (test_indices.PruebasIndices.test_faltantes_y_duplicados) ... ok
+test_formulas_y_orden_invertido (test_indices.PruebasIndices.test_formulas_y_orden_invertido) ... ok
+test_integracion_tunja (test_indices.PruebasIndices.test_integracion_tunja) ... ok
+test_nodata_y_reflectancia_invalida (test_indices.PruebasIndices.test_nodata_y_reflectancia_invalida) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.068s
+
+OK
+4 GeoTIFF + figura + estadísticas + registro: /tmp/tmpzcxcbwl1
+NDVI: mediana=0.4500, válidos=110551
+EVI: mediana=0.2601, válidos=110551
+SAVI: mediana=0.2663, válidos=110551
+NBR: mediana=0.1450, válidos=110551

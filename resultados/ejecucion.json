@@ -1,0 +1,37 @@
+{
+  "archivo": "Landsat8_SR_Tunja.tif",
+  "sha256": "89716c2c41d1219466b9d9fc72e791af5c788367e2e1737f7b130bb7dbfb6fab",
+  "dimensiones": [
+    334,
+    333
+  ],
+  "modo": "reflectancia",
+  "escala": 1.0,
+  "offset": 0.0,
+  "bandas": {
+    "azul": 1,
+    "rojo": 3,
+    "nir": 4,
+    "swir2": 6
+  },
+  "descripciones": [
+    "SR_B2",
+    "SR_B3",
+    "SR_B4",
+    "SR_B5",
+    "SR_B6",
+    "SR_B7"
+  ],
+  "geotransformacion": [
+    675795.0,
+    30.0,
+    0.0,
+    617085.0,
+    0.0,
+    -30.0
+  ],
+  "proyeccion": "PROJCS[\"WGS 84 / UTM zone 18N\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"latitude_of_origin\",0],PARAMETER[\"central_meridian\",-75],PARAMETER[\"scale_factor\",0.9996],PARAMETER[\"false_easting\",500000],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH],AUTHORITY[\"EPSG\",\"32618\"]]",
+  "gdal": "3.10.3",
+  "numpy": "2.2.4",
+  "matplotlib": "3.10.1+dfsg1"
+}
